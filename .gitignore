@@ -1,0 +1,12 @@
+# 密钥与本地环境
+.env
+*.key
+*_key.txt
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 本地配置副本(不要提交含真实 key 的配置)
+cordis.patch.yml
